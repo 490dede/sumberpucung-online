@@ -241,6 +241,7 @@
     "hookBgImg": "",
     "hookImgs": [
       "images/hook1.jpg",
+      "images/hook2.jpg",
       "images/hook3.jpg"
     ]
   },
@@ -297,5 +298,5 @@
     "closing": "Tenang, di O-klin belanjanya dibuat sesantai titip ke toko langganan. Lanjut ke bawah ya 👇",
     "catatan": "Catatan: O-klin adalah toko online yang membantu menjualkan produk berbagai produsen & supplier. Kemasan & produk dijaga tetap asli dari produsen/suppliernya."
   },
-  "IMG_VER": 1798138519020
+  "IMG_VER": 1798140899796
 }
