@@ -6,7 +6,7 @@
       "harga": 8500,
       "coret": 0,
       "singkat": "Rasa khas yang murah meriah",
-      "desk": "Sarapan nggak perlu ribet. Nasi Pecel resep terpercaya—gurihnya pas, porsi bikin kenyang, dan dikirim cepat langsung ke pintu rumah\n\nPengiriman Cepat: Diproses sigap dan dikirim tepat waktu, hangat sampai tujuan.\n\n[gambar:images/nasipecel1.webp\n\nKangen rasa rumahan yang bikin nagih? Nikmati porsi mengenyangkan dengan bumbu khas yang terjaga kualitasnya. Pesan sekarang sebelum kehabisan!\n",
+      "desk": "Sarapan nggak perlu ribet. Nasi Pecel resep terpercaya—gurihnya pas, porsi bikin kenyang, dan dikirim cepat langsung ke pintu rumah\n\nPengiriman Cepat: Diproses sigap dan dikirim tepat waktu, hangat sampai tujuan.\n\n[gambar:images/nasipecel1.webp]\n\nKangen rasa rumahan yang bikin nagih? Nikmati porsi mengenyangkan dengan bumbu khas yang terjaga kualitasnya. Pesan sekarang sebelum kehabisan!\n",
       "img": "produk1.jpg",
       "yt": "",
       "status": "Tersedia",
@@ -233,7 +233,7 @@
   },
   "SET": {
     "wa": "62881082928759",
-    "pixel": "1175164978203586",
+    "pixel": "",
     "view": 30,
     "webhook": "",
     "yt": "",
