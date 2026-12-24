@@ -2,104 +2,135 @@
   "PRODUCTS": [
     {
       "id": 1,
-      "nama": "Krupuk Bakso Super Gurih 100gr",
-      "harga": 35700,
-      "coret": 38000,
-      "singkat": "Gurih, renyah, original.",
-      "desk": "Kripik bakso original, digoreng renyah.\n\nCocok buat temen nugas dimana aja, nonton, jalan jalan, bersama yang tersayang dirumah.\nBahan fresh pilihan, proses higienis, gak pake pengawet dan perasa buatan, kemasan aman.\n\nYang domisili kota Malang bisa sameday🏍 \nTanggal expired selalu aman\nDijamin order ulang karena enaknya nagih!\n\ndikirim dari kota Malang, Jawa Timur",
-      "img": "images/1000187406.jpg",
+      "nama": "Super Clean Super Hemat Deterjen Cair 450ml",
+      "harga": 22000,
+      "coret": 24700,
+      "singkat": "Super bersih, wangi & hemat.",
+      "desk": "Eco-Wash Liquid Detergent bahan 98% natural origin ingredients dengan kekuatan bahan nabati yang ampuh mengangkat noda membandel, namun tetap lembut untuk serat pakaian dan aman untuk kulit sensitif.\n[gambar:images/necerel-detergent-2.webp]\n\n🌱 Keunggulan Utama:\n\n✅ Plant-Based Formula\nSurfaktan dari tanaman, biodegradable & ramah lingkungan\n\n✅ 0% Toxic Chemicals\nBebas SLS/SLES, klorin (pemutih keras), dan paraben\n\n👶 Aman untuk Keluarga & Bayi\nMinim residu kimia, tidak memicu gatal atau alergi\n\n🌊 Easy Rinse\nBusa mudah dibilas, hemat air, tanpa rasa licin\n\n🙌 Gentle on Hands\nNyaman untuk cuci manual, tidak membuat tangan panas atau kasar\n\n🧪 Kandungan Unggulan:\n- Plant-Based Cleaning Agents – daya bersih tinggi & mudah terurai\n- Coco-Betaine – busa lembut dari kelapa, ramah kulit\n- Vegetable Glycerin – menjaga kelembutan kain & tangan\n- Natural Mineral Salt – pengental alami yang aman\n- Purified Water – air murni tersaring untuk kualitas higienis\n\n\n📌 Cara Pakai:\nMesin Cuci: 30–50 ml untuk 5–7 kg cucian\n\nCuci Tangan: 30 ml / 10 liter air, rendam 15–30 menit\n\nNoda Berat: Oleskan langsung ke noda sebelum dicuci\n[gambar:images/necerel-detergent-3.webp]\n\n\n💡 Kenapa Harus Necerel Eco-Wash?\nKarena detergen biasa sering meninggalkan residu kimia yang membuat kulit gatal dan tangan kasar. Necerel membersihkan tuntas dengan tetap menjaga kesehatan keluarga.\n\n🛒 Saatnya beralih ke detergen yang lebih aman & ramah lingkungan!\n\ndikirim dari: Malang, Jawa Timur\nSameday untuk pengiriman kab. Malang",
+      "img": "images/1000188322.jpg",
       "yt": "",
       "status": "Tersedia",
-      "varianAktif": true,
+      "varianAktif": false,
       "varianTipe": "ukuran",
-      "varian": [
-        {
-          "nama": "100gr",
-          "harga": 32700
-        },
-        {
-          "nama": "35gr",
-          "harga": 12700
-        }
-      ],
+      "varian": [],
       "imgs": [
-        "images/1000187133.jpg",
-        "images/1000187132.jpg",
-        "images/1000187134.jpg",
-        "images/1000187131.jpg",
-        "images/1000187406.jpg"
-      ]
+        "images/1000188323.jpg"
+      ],
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 2000
     },
     {
       "id": 2,
-      "nama": "Kripik Pisang Manis",
-      "harga": 15000,
-      "coret": 22000,
-      "singkat": "Manis, renyah, nagih.",
-      "desk": "Kripik pisang manis legit.\n\nManisnya pas, tidak eneg.\n\nChat Admin dulu kalau mau tanya rasa.",
+      "nama": "Foam Pembersih Toilet 500ml | Pembersih WC ",
+      "harga": 39900,
+      "coret": 43000,
+      "singkat": "Bersihkan kerak bandel, kuman, bakteri",
+      "desk": "Foam Pembersih Toilet 500ml ya ibu ibu💕🥰!!\nIni baru solusi praktis membersihkan WC dan toilet. Busa lembut bekerja aktif, kotoran, noda membandel, dan bakteri dibersihkan tuntas menyeluruh hingga ke bagian sulit dijangkau.\n[gambar:images/ghtoilet-3.webp]\n\nKeunggulan Produk\n• Membantu membasmi kuman hingga 99.99%\n• Membuat toilet bersih higienis & mengkilap seperti baru\n• Busa lembut menempel lebih lama di permukaan\n• Aman digunakan untuk toilet duduk & jongkok\n• Aroma segar, membantu mengurangi bau tidak sedap\n[gambar:images/ghtoilet-4.webp]\n[gambar:images/ghtoilet-5.webp\n\nCara Penggunaan\n• Semprotkan foam secukupnya ke permukaan toilet\n• Diamkan ±5–10 menit agar busa bekerja maksimal\n• Sikat Menyeluruh\n• Bilas dengan air hingga bersih\n[gambar:images/ghtoilet-6.webp][gambar:images/ghtoilet-7.webp]\n\nSpesifikasi Produk\n• Nama Produk: GlowHome Foam Pembersih Toilet\n• Isi Bersih: 500 ml\n• Bentuk: Spray Foam\n• Fungsi: Pembersih WC / Toilet\n• Kemasan: Botol semprot ( Sudah termasuk Semprotan Nozle)\n\ndikirim dari: Cengkareng, Jawa Barat\nSameday hanya untuk wilayah Jakarta Barat",
       "img": "images/produk2.jpg",
       "yt": "",
-      "status": "Sembunyikan",
-      "imgs": [],
+      "status": "Tersedia",
+      "imgs": [
+        "images/1000189043.webp"
+      ],
       "varianAktif": false,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [],
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 2700
     },
     {
       "id": 3,
-      "nama": "Kripik Tempe",
-      "harga": 13000,
-      "coret": 0,
-      "singkat": "Gurih tempe asli.",
-      "desk": "Kripik tempe gurih.\n\nProteinnya dapet, ngemilnya enak.",
+      "nama": "Best Honey Sari Lemon Hemat Ekonomis 100ml Stok Global: ∞",
+      "harga": 24700,
+      "coret": 28500,
+      "singkat": "Sehatnya khasiat lemon tiap hari",
+      "desk": "Air lemon asli melalui filterisasi terjaga kualitasnya, tanpa tambahan air, pengawet dan gula tambahan.\n\nLemon memiliki banyak manfaat mulai dari kesehatan hingga kecantikan.\n\n[gambar:images/besthoney-lemon1.webp]\n\nKandungan dalam Lemon : \n\n- Vitamin B5,B3 , B2 dan B1 serta Vitamin C\n\n- Asam Folat \n\n- Zat besi \n\n- Magnesium \n\n- Kalium \n\n- Fosfor \n\n- Asam Sitrat\n\n[gambar:images/besthoney-lemon3.webp]\n\n\nManfaat : \n\n- Menhidrasi tubuh\n\n- Mempercantik Kulit \n\n- Mendetox tubuh \n\n- Sumber vitamin C \n\n- Menurunkan berat badan \n\n- Mencegah penuaan dini \n\n- Membantu membersihkan sistem pencernaan \n\n- Meningkatkan daya tahan tubuh \n\n- Mencegah batu ginjal \n\n[gambar:images/besthoney-lemon2.webp]\n\nBest before : 6 Bulan\n\n\n\nSaran Konsumsi :\n\n- Kocok dahulu sebelum dibuka, diminum 3x sehari sebelum makan dengan takaran 3 sdm + 350 ml.\n\n\n\n*penyimpanan di suhu pendingin bisa bertahan hingga 3 bulan\n\n*GRATIS \"BUBBLE WRAP\" Sebagai keamanan selama perjalanan \n\n\n\nHARGA PROMO!\n\ndikirim dari: JAWA TIMUR, MALANG, LOWOKWARU\nBISA COD Ke Seluruh Indonesia\n\n\n\n-----------------------------------\n\n\n\nPilih selalu Bestlemon, karena yang terbaik akan selalu menjaga kualitas terbaiknya \n\n\n\nYuk buruan dipesan, sehat itu simple.\n\nJangan Lupa Videokan Paket Saat sampai ya..\n",
       "img": "images/produk3.jpg",
       "yt": "",
-      "status": "Sembunyikan",
+      "status": "Tersedia",
       "imgs": [],
       "varianAktif": false,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [],
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 1800
     },
     {
       "id": 4,
-      "nama": "Keripik Ubi Ungu",
-      "harga": 15000,
-      "coret": 18000,
-      "singkat": "Ubi ungu manis alami.",
-      "desk": "Keripik ubi ungu.\n\nWarnanya cantik, rasanya manis alami.",
+      "nama": "Best Honey Extra Virgin Coconut Oil Minyak Kelapa Murni Alami",
+      "harga": 63400,
+      "coret": 69900,
+      "singkat": "Solusi sehat keluarga",
+      "desk": "P-IRT : 2103507011569-28\n\nBest Honey Coconut Oil Besthoney berasal dari daging kelapa segar lokal di Indonesia yang diekstraksi dari sulingan pertama. Pengolahan tanpa pemanasan, membuat nutrisi yang terkandung dalam VCO tetap utuh.\n\nTanpa  bau tengik, membuat VCO enak, aman dan nyaman untuk dikonsumsi sebagai Supplemen Kesehatan sehari-hari\n\n[gambar:images/coconoil1.webp]\n\nTersedia kemasan 250ml (Ekonomis)\n\n\nPetunjuk Pemakaian : \n\n- Dioleskan pada Kulit (sebagai pengganti body lotion)\n- Diminum langsung : \n\nDewasa : 2 x 2 Sendok Makan\n\n\nAnak - Anak  : 2 x 1 Sendok Makan\n\n[gambar:images/coconoil4.webp]\n\n\nManfaat VCO :\n\n- Membantu program diet\n- Merawat kecantikan kulit dan rambut\n- Meningkatkan kekebalan dan imun tubuh\n- Mencegah Penyakit Jantung dengan cara meningkatkan antioksidan\n- Mencegah kerusakan gigi\n- Meningkatkan fungsi otak\n- Mengatasi Penyakit diabetes\n- Meningkatkan Tenaga\n- Menyeimbangkan Hormon\n- Melancarkan pencernaan\n\nPenyimpanan : \n\n- Simpan di suhu ruang (Usahakan jangan di dalam ruangan dingin atau ber-AC)\n- Jika VCO membeku/mengkristal, rendam botol kedalam air hangat. Maka VCO akan kembali cair seperti semula.\n\n\n\nMasa Simpan :\n- 2 Tahun\n\n\n\nKeterangan :\n\n• Hati-hati Produk Palsu! Kami hanya menjual produk yang 100% Original.\n\n• Gratis bubble wrap/polimailer & Box sesuai dengan standard SOP kami.\n\n• Garansi jika ada kebocoran\n",
       "img": "images/produk4.jpg",
       "yt": "",
-      "status": "Sembunyikan",
+      "status": "Tersedia",
       "imgs": [],
       "varianAktif": false,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [],
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 1700
     },
     {
       "id": 5,
-      "nama": "Kripik Kentang Balado",
-      "harga": 14000,
-      "coret": 0,
-      "singkat": "Pedas balado nampol.",
-      "desk": "Kripik kentang balado pedas.\n\nBuat yang suka pedas, ini wajib coba.",
+      "nama": "Pelurus & Perapih Rambut Portabel 2 in 1",
+      "harga": 48500,
+      "coret": 55000,
+      "singkat": "Rapih & indah kapan aja, dimana aja",
+      "desk": "Pelurus rambut tanpa kabel, Anti panas 2 dalam 1 pelurus rambut dan pelurus portabel isi ulang USB sikat pelurus rambut 70 menit baterai panjang sikat pelurus rambut untuk rumah perjalanan untuk wanita\n\n[gambar:images/sisir-a1.webp]\n\n\nFitur:\n\n1. Bodi Mini, alat portabel:Dengan desainnya yang ringan dan ringkas, sikat pelurus rambut tanpa kabel kami adalah alat portabel yang tidak membutuhkan banyak ruang. Buat rambut Anda tetap rapi dan bergaya di mana pun Anda pergi. Dengan mudah memasangnya ke dalam tas Anda dan berubah menjadi kecantikan yang elegan.\n\n2. Sisir perawatan rambut 3D:Melindungi setiap untai rambut dengan lembut dengan sisir pelurus rambut panas kami. Gigi yang diatur secara ilmiah membungkus setiap untai, memastikan bahkan distribusi panas tanpa menarik atau mendengkur.\n\n3. Baterai berkapasitas besar:Ucapkan selamat tinggal untuk mengisi kekhawatiran! Sikat pelurus portabel kami ringan dan menawarkan pengisian daya USB, memenuhi kebutuhan harian Anda. Baterai kapasitas tinggi menyediakan sekitar 5-6 sesi meluruskan styling, tahan selama sekitar 70 menit.\n\n4. Lapisan keramik pelindung rambut:Makin rambut Anda tanpa menyebabkan kerusakan. Sikat pelurus rambut kami memiliki lapisan keramik halus yang peduli untuk rambut Anda saat menyisir. Lapisan keramik dirancang untuk Perlindungan Rambut, memulihkan rambut kilau alami.\n\n5. Teknologi kontrol suhu cerdas:Memberikan rambut Anda dengan suhu nyaman menggunakan kami Sisir pelurus.Berbagai pengontrol suhu yang memenuhi berbagai jenis rambut. Terlihat lebih halus dan mengubah tekstur rambut. Sisir pelurus ini dapat digunakan untuk pelurus dan pengeriting, membuatnya menjadi teman yang sempurna untuk gaya confident sepanjang hari.\n\n\n[gambar:images/sisir-a3.webp]\n\n\n\n\nSpesifikasi:\n\n\nWarna (pilihan): hijau/ungu/merah muda\n\nUkuran: 18.5*3.5cm/7.28*1.37 inci\n\nFrekuensi terukur: 50hz\n\nDaya terukur: 45w\n\nPenggunaan: pengisian daya usb (charger hape)\n\n[gambar:images/sisir-a2.webp]\n\nCatatan:\n\nKarena perbedaan monitor dan efek cahaya, warna barang sesungguhnya mungkin sedikit berbeda dari warna yang ditampilkan pada gambar. Terima kasih!\n\n[gambar:images/sisir-a4.webp]\n\n\nPerkenankan pengukuran selisih 1-2cm karena pengukuran manual.",
       "img": "images/produk5.jpg",
       "yt": "",
-      "status": "Sembunyikan",
+      "status": "Tersedia",
       "imgs": [],
-      "varianAktif": false,
+      "varianAktif": true,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [
+        {
+          "nama": "Pink",
+          "harga": 63400
+        },
+        {
+          "nama": "Hijau",
+          "harga": 63400
+        },
+        {
+          "nama": "Ungu",
+          "harga": 63400
+        }
+      ],
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 2200
     },
     {
       "id": 6,
-      "nama": "Makaroni Pedas",
-      "harga": 12000,
-      "coret": 15000,
-      "singkat": "Makaroni pedas kriuk.",
-      "desk": "Makaroni pedas kriuk-kriuk.\n\nLevel pedasnya bikin nagih.",
+      "nama": "Teh Bunga Telang Bunga Kering 25gr Grade A Herbal Alami",
+      "harga": 38800,
+      "coret": 46800,
+      "singkat": "Solusi mudah hidup sehat",
+      "desk": "Bunga Telang (butterfly pea) berasal dari Bunga Telang jenis tumpuk atau memiliki kelopak banyak (double petal) seperti bunga mawar. \n\nBunga yang dipetik dari kebun sendiri dengan budidaya ORGANIK Diproses secara higienis dengan dikeringkan menggunakan panas matahari sehingga warna lebih cantik dan tidak banyak nutrisi yang rusak akibat pemanasan. \n\n[gambar:images/besthon-tehtelang-3.webp]\n\n\nBunga Telang Tumpuk kami berkualitas PREMIUM, memiliki kandungan warna biru lebih pekat, sehingga manfaatnya jauh lebih banyak, baik untuk kesehatan maupun kecantikan. Bunga Telang Tumpuk bisa juga sebagai bahan pewarna makanan atau minuman (seperti teh maupun minuman lainnya). Dengan dicampurkan perasan lemon, akan menambahkan warna teh lebih ungu.\n\n[gambar:images/besthon-tehtelang-1.webp]\n\n\nManfaat Teh Biru bunga telang yaitu:\n1. Meningkatkan sistem imun\n2. Mengobati sakit tenggorokan.\n3. Bahan pewarna makanan alami\n4. Detoksifikasi\n5. Mengobati gangguan penglihatan\n6. Mencerdaskan otak, dls.\n7. Sangat cocok untuk anak anak, remaja dan orang tua.\n\nTersedia Kemasan : \n1. 25 GRAM\n\nSaran Penyajian :\n1. Dewasa 2 sendok makan dengan air Hangat 1 gelas -/+ 200ml\n(bisa ditambahkan dengan madu Best Honey)\n\nSaran Penyimpanan:\nJika sudah dibuka sebaiknya simpan di kulkas untuk menjaga kesegaran.\n\nWaktu Minum :\n1. Pagi sebelum sarapan\n2. Malam hari sebelum tidur\n\n[gambar:images/besthon-tehtelang-2.webp]\n[gambar:images/besthon-tehtelang-4.webp]\n\nDikirim Dari: JAWA TIMUR, MALANG, LOWOKWARU\n\n#bungatelang #besthoney #tehbunga #tehbungatelang",
       "img": "images/produk6.jpg",
       "yt": "",
-      "status": "Sembunyikan",
+      "status": "Tersedia",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": [],
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 2100
+    },
+    {
+      "id": 7,
+      "nama": "Catokan ASL 908 Sisir Catok Rambut Curly Pelurus Rambut Aksesories Perawatan Rambut Model Portable",
+      "harga": 58700,
+      "coret": 72500,
+      "singkat": "Rambut rapih indah dimana aja, kapan aja",
+      "desk": "Fast Hair Straightener Comb Brush  sisir inovasi pertama di Dunia.\n\nHanya dalam waktu 5 detik rambut akan lurus sempurna , Tidak ada efek membakar, Menyehatkan rambut karena mengandung ION jadi sangat aman untuk dipakai setiap kali anda menyisir rambut. Hasil rambut lurus dan halus.\n\n[gambar:images/sisir-asl-2.webp]\n\n\n[gambar:images/sisir-asl-4.webp]\n\n\n*Sisir rambut dan meluruskan rambut!\n\n* 5 detik meluruskan rambut Anda, 30 detik pemanasan.\n\n* 0 membakar 0 bahaya!\n\n* Terlaris di japan\n\n[gambar:images/sisir-asl-5.webp]\n\n\nSpesifikasi produk:\n\n-Input Voltage: 220V\n\n-Reted Power: 29W\n\n-Heating Mode: PTC heating\n\n-Size Produk: 255*38*45mm\n\n-Suhu Min: 130°C\n\n-Suhu Max: 200°C\n\n-Campuran Suhu: 150°C \n\n- Panjang kawat: sekitar 230 cm\n\n\n\nWaktu pemanasan/optimal styling waktu: 30 detik\n\n[gambar:images/sisir-asl-6.webp]\n\nMeluruskan rambut waktu: 5 detik. Menyisirnya dan menjadi lurus selama 5 detik.\n\n\n\nPenyesuaian termostat segmen: 5 derajat\n\n\n\nLEBIH BARU LEBIH BAGUS",
+      "img": "images/produk7.jpg",
+      "yt": "",
+      "status": "Tersedia",
+      "cashbackJenis": "rupiah",
+      "cashbackNilai": 2700,
       "imgs": [],
       "varianAktif": false,
       "varianTipe": "warna",
@@ -109,11 +140,11 @@
   "BANNERS": [
     {
       "id": 101,
-      "nama": "Paket Hemat Ngemil",
+      "nama": "Paket Hemat Kebutuhan Rumah",
       "harga": 29000,
       "coret": 39000,
-      "singkat": "Paket hemat isi 3.",
-      "desk": "Paket hemat isi 3 snack pilihan.\nHemat, cocok buat stok kosan.\nChat Admin dulu kalau mau tanya isi paket \nhttps://maps.app.goo.gl/5Whd8Ldevr3NSDZHA?g_st=ac",
+      "singkat": "Paket hemat isi 3 kebutuhan.",
+      "desk": "Paket hemat isi 3 kebutuhan harian pilihan.\nHemat buat stok rumah atau kos, nggak perlu bolak-balik beli.\nChat Admin dulu kalau mau tanya isi paketnya.",
       "img": "images/1000187406.jpg",
       "yt": "",
       "status": "Tersedia",
@@ -127,83 +158,74 @@
       ],
       "varianAktif": false,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [],
+      "cashbackJenis": "",
+      "cashbackNilai": 0
     },
     {
       "id": 102,
-      "nama": "Kripik Lumba",
+      "nama": "Deterjen Cair Andalan",
       "harga": 18000,
       "coret": 25000,
-      "singkat": "Kripik lumba renyah.",
-      "desk": "Kripik lumba renyah gurih.\n\nStok terbatas, buruan.",
-      "img": "hero-16x9.webp",
+      "singkat": "Yang paling sering dipesan.",
+      "desk": "Deterjen cair yang paling sering dipesan ulang.\n\nStok terbatas, buruan amankan buat stok di rumah.",
+      "img": "images/hero-16x9.webp",
       "yt": "",
       "status": "Sembunyikan",
       "label": "Best Seller",
       "imgs": [],
       "varianAktif": false,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [],
+      "cashbackJenis": "",
+      "cashbackNilai": 0
     },
     {
       "id": 103,
-      "nama": "Snack Sehat Bundle",
+      "nama": "Paket UMKM & Toko",
       "harga": 35000,
       "coret": 45000,
-      "singkat": "Bundle snack sehat.",
-      "desk": "Bundle snack sehat.\n\nRendah gula, tetap enak.",
+      "singkat": "Kebutuhan usaha dan toko dalam satu paket.",
+      "desk": "Deterjen, sabun, dan kawan-kawannya dalam satu paket.\n\nPraktis buat anak kos, sekali pesan stok aman beberapa minggu.",
       "img": "images/banner3.jpg",
       "yt": "",
       "status": "Sembunyikan",
-      "label": "Sehat",
+      "label": "Buat Kos",
       "imgs": [],
       "varianAktif": false,
       "varianTipe": "warna",
-      "varian": []
+      "varian": [],
+      "cashbackJenis": "",
+      "cashbackNilai": 0
     }
   ],
-  "PROMOS": [
-    {
-      "judul": "KRIPZZ10 - Diskon 10%",
-      "kode": "KRIPZZ10",
-      "nilai": "Diskon 10%",
-      "desk": "Diskon 10% untuk semua produk.\n\nSyarat:\n- Berlaku 1x per pesanan\n- Tidak bisa digabung promo lain",
-      "aktif": true
-    },
-    {
-      "judul": "GRATIS ONGKIR Malang",
-      "kode": "MALANGFREE",
-      "nilai": "Ongkir Rp0 (Same Day Malang)",
-      "desk": "Gratis ongkir untuk pengiriman Same Day Malang.\n\nSyarat:\n- Lokasi di Kota Malang\n- Konfirmasi admin di WA",
-      "aktif": true
-    }
-  ],
+  "PROMOS": [],
   "PAIN": [
     {
       "img": "images/pain1.jpg",
-      "judul": "Duh, Snack-nya Higienis Nggak Ya?",
-      "desk": "Beli snack online tuh deg-degan. Kemasannya rapat nggak? Dibuatnya bersih nggak? Jangan sampai udah murah, eh malah melempem, kotor, atau bikin perut nggak enak. Apalagi buat anak & keluarga di rumah.",
-      "pill1": "Takut nggak higienis",
-      "pill2": "Takut melempem"
+      "judul": "Barang Datang, Kok Nggak Sesuai Foto?",
+      "desk": "Ini yang paling bikin was-was belanja online. Di foto kelihatan bagus, pas datang ukurannya beda, kemasannya penyok, atau malah bukan barang aslinya. Apalagi buat kebutuhan keluarga di rumah, nggak mau coba-coba.",
+      "pill1": "Takut nggak sesuai foto",
+      "pill2": "Takut barang nggak asli"
     },
     {
       "img": "images/pain2.jpg",
-      "judul": "Paketnya Aman Sampai Rumah Nggak Ya?",
-      "desk": "Udah semangat checkout, eh paket datang penyok, isinya remuk, atau malah nyasar. Belum lagi ribet harus keluar rumah, nunggu kurir, dan nggak tahu paketnya dipacking beneran aman apa nggak.",
-      "pill1": "Takut paket remuk",
-      "pill2": "Takut ribet nungguin kurir"
+      "judul": "Stok Habis Pas Lagi Nggak Sempat Keluar?",
+      "desk": "Deterjen habis pas cucian numpuk, sabun habis pas lagi buru-buru. Mau keluar males, barangnya berat, belum antri dan macetnya. Buat anak kos sama aja, pulang kuliah udah capek, masih harus mampir beli kebutuhan.",
+      "pill1": "Takut kehabisan stok",
+      "pill2": "Males bawa barang berat"
     }
   ],
   "SOLUSI": {
     "img": "images/solusi.jpg",
-    "judul": "Pesan Gampang, Bayar Gampang, Sampai Cepat.",
-    "kirim": "Buat kamu di Kota Malang, bisa SAME DAY — pesan hari ini, snack sampai hari ini juga. Buat luar kota, aman via ekspedisi: JNE, J&T, SPX / Shopee Express, Lion Parcel, dan ekspedisi lainnya. Semua dipacking rapat + bubble wrap biar nggak remuk di jalan.",
-    "bayar": "Tinggal pilih yang paling enak buat kamu: QRIS — scan langsung beres, E-Wallet — DANA / OVO / GoPay / ShopeePay, Transfer Bank — tinggal transfer, kirim bukti, beres. Nggak perlu ribet, nggak perlu keluar rumah buat bayar.",
-    "alur": "➡️Pilih snack, jumlah sekalian cara bayar dan pengirimannya, konfirmasi WA Admin sekaligus bayar, tunggu di rumah. Udah, segampang itu🥰💯💢",
-    "label": "SOLUSINYA DI KRIPZZ ✨",
-    "sub": "Udah nggak ada lagi drama was-was. Di Kripzz, semuanya kita bikin semudah jajan di warung sebelah.",
-    "kirimJudul": "Kirimnya Ngebut, Pilihannya Banyak",
-    "kirimPill1": "SAME DAY • Malang Kota",
+    "judul": "Pilih, Chat, Beres. Barang Kami Antar.",
+    "kirim": "Asal pengiriman tertera di deskripsi tiap produk. Kalau sekota dengan penjualnya, bisa sameday pakai ojek online pilihanmu atau antar mandiri, atur santai di WA. Kalau beda kota, aman via ekspedisi JNE, J&T, SPX, Lion Parcel, dan lainnya. Semua dipacking rapat biar nggak bocor atau penyok di jalan.",
+    "bayar": "Tinggal pilih yang paling enak buat kamu: QRIS — scan langsung beres, E-Wallet — DANA / OVO / GoPay / ShopeePay, Transfer Bank — tinggal transfer, kirim bukti, beres. Nggak perlu keluar rumah buat bayar.",
+    "alur": "➡️ Scroll santai, pilih kebutuhan yang lagi habis, masukkan keranjang sekalian atur kirim & bayarnya, konfirmasi lewat WA Admin, lalu tunggu di rumah atau kos. Udah, segampang itu 🥰",
+    "label": "GAMPANGNYA DI O-KLIN ✨",
+    "sub": "Nggak ada drama scroll berjam-jam. Di O-klin rasanya kayak titip belanja ke toko langganan dekat rumah, tinggal bilang butuh apa. Tiap penjual menentukan cashback-nya sendiri, ada yang rupiah ada yang persen, semuanya langsung motong total tanpa kode promo.",
+    "kirimJudul": "Diantar Cepat, Dekat Sini Aja",
+    "kirimPill1": "SAME DAY • Jika Sekota",
     "kirimPill2": "JNE J&T SPX Lion Parcel + Lainnya",
     "bayarJudul": "Bayarnya Bebas, Nggak Ribet",
     "bayarPill1": "QRIS",
@@ -213,11 +235,11 @@
   },
   "SET": {
     "wa": "62881082928759",
-    "pixel": "1105294762552962",
+    "pixel": "",
     "view": 30,
-    "webhook": "https://hook.eu1.make.com/bojmm1en3tn35qe98ro4sfkr3lbtpru1",
-    "yt": "dQw4w9WgXcQ",
-    "hookBg": "#fff8ee",
+    "webhook": "",
+    "yt": "",
+    "hookBg": "#ffffff",
     "hookBgImg": "",
     "hookImgs": [
       "images/hook1.jpg",
@@ -225,8 +247,8 @@
       "images/hook3.jpg"
     ]
   },
-  "hookT": "Laper? Ngemil Dulu Aja, Yuk!",
-  "hookD": "Snack sehat, harga anak kos friendly. Pesan online, dikirim ke rumah. Kemasan asli dari produsen.",
+  "hookT": "Kebutuhan Rumah, UMKM & Toko di Sumberpucung, Tinggal Chat Aja",
+  "hookD": "Buat warga Sumberpucung, Kab. Malang dan sekitarnya radius 5 km. Scroll santai, pilih yang lagi habis, biar kami yang antar. Deterjen, sabun, sampai kebutuhan harian buat rumah tangga, usaha UMKM, dan toko. Harga bersahabat, kemasan asli dari penjualnya, banyak produk ada cashback yang langsung dipotong di total belanjamu.",
   "TESTI": [
     {
       "img": "images/testi1.jpg",
@@ -265,18 +287,18 @@
     }
   ],
   "TESTI_META": {
-    "judul": "Kata Mereka yang Sudah Ngemil",
-    "sub": "Bukan kata kita, tapi kata chat mereka ke Admin. Geser untuk lihat semua.",
+    "judul": "Kata Mereka yang Sudah Belanja",
+    "sub": "Bukan kata kami, tapi kata chat mereka ke Admin. Geser untuk lihat semua.",
     "mode": "geser",
     "autoplay": true,
     "interval": 4
   },
   "PAIN_META": {
-    "label": "RELATE NGGAK? 🤔",
-    "judul": "Pernah Gini Juga Nggak Sih?",
-    "sub": "Ngemil itu harusnya seneng, bukan was-was. Tapi jujur aja, ini yang sering bikin kita mikir 2x sebelum checkout snack online...",
-    "closing": "Tenang, di Kripzz semua rasa was-was itu kita beresin. Lanjut ke bawah ya 👇",
-    "catatan": "Catatan: Kripzz adalah toko online & distributor berbagai produsen & supplier. Kemasan & Produk dijaga tetap asli dari produsen/suppliernya."
+    "label": "PERNAH NGALAMIN? 🤔",
+    "judul": "Belanja Online, Kok Malah Ribet?",
+    "sub": "Niatnya hemat waktu dan tenaga, eh malah scroll berjam-jam banding-banding harga. Ujung-ujungnya ongkir lebih mahal dari barangnya...",
+    "closing": "Tenang, di O-klin belanjanya dibuat sesantai titip ke toko langganan. Lanjut ke bawah ya 👇",
+    "catatan": "Catatan: O-klin adalah toko online yang membantu menjualkan produk berbagai produsen & supplier. Kemasan & produk dijaga tetap asli dari produsen/suppliernya."
   },
-  "IMG_VER": 1797574206202
+  "IMG_VER": 1798093871553
 }
