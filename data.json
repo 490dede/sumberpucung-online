@@ -19,22 +19,29 @@
     },
     {
       "id": 2,
-      "nama": "Foam Pembersih Toilet 500ml | Pembersih WC ",
-      "harga": 39900,
-      "coret": 43000,
-      "singkat": "Bersihkan kerak bandel, kuman, bakteri",
-      "desk": "Foam Pembersih Toilet 500ml ya ibu ibu💕🥰!!\nIni baru solusi praktis membersihkan WC dan toilet. Busa lembut bekerja aktif, kotoran, noda membandel, dan bakteri dibersihkan tuntas menyeluruh hingga ke bagian sulit dijangkau.\n[gambar:images/ghtoilet-3.webp]\n\nKeunggulan Produk\n• Membantu membasmi kuman hingga 99.99%\n• Membuat toilet bersih higienis & mengkilap seperti baru\n• Busa lembut menempel lebih lama di permukaan\n• Aman digunakan untuk toilet duduk & jongkok\n• Aroma segar, membantu mengurangi bau tidak sedap\n[gambar:images/ghtoilet-4.webp]\n[gambar:images/ghtoilet-5.webp\n\nCara Penggunaan\n• Semprotkan foam secukupnya ke permukaan toilet\n• Diamkan ±5–10 menit agar busa bekerja maksimal\n• Sikat Menyeluruh\n• Bilas dengan air hingga bersih\n[gambar:images/ghtoilet-6.webp][gambar:images/ghtoilet-7.webp]\n\nSpesifikasi Produk\n• Nama Produk: GlowHome Foam Pembersih Toilet\n• Isi Bersih: 500 ml\n• Bentuk: Spray Foam\n• Fungsi: Pembersih WC / Toilet\n• Kemasan: Botol semprot ( Sudah termasuk Semprotan Nozle)\n\ndikirim dari: Cengkareng, Jawa Barat\nSameday hanya untuk wilayah Jakarta Barat",
+      "nama": "Es Kopi Espresso & Butterscotch | Sruputzz Es Kopi",
+      "harga": 10000,
+      "coret": 0,
+      "singkat": "Espresso & Butterscotch!!",
+      "desk": "Ngantuk? Deadline numpuk?\nSruputzz dulu dong!!\nEspresso-nya nendang, Butterscotch-nya nagih. Sekali coba, auto balik lagi!\n\n[gambar:images/terisa-eskopi-1.webp]\n\nTugas boleh berat, kopinya jangan mahal-mahal.\nsruputzz!! Espresso buat fokus, Butterscotch buat mood naik. Temen nugas paling setia!\n\nYang bold pilih Espresso, yang creamy manis pilih Butterscotch. Kamu tim mana?\nEspresso & Butterscotch, dinginnya dapet, rasanya dapet, harganya bersahabat. Pesan sekarang, jangan cuma lihat story orang!\n\n[gambar:images/terisa-eskopi-2.webp]\n\n\nPahitnya pas, manisnya nagih.\nItu baru sruputzz!!\n\n[gambar:images/terisa-eskopi-3.webp]\n\n\nLokal Sumberpucung - pilih, pesen, dikirim sekarang",
       "img": "images/produk2.jpg",
       "yt": "",
       "status": "Tersedia",
-      "imgs": [
-        "images/1000189043.webp"
+      "imgs": [],
+      "varianAktif": true,
+      "varianTipe": "model",
+      "varian": [
+        {
+          "nama": "Espresso",
+          "harga": 10000
+        },
+        {
+          "nama": "Butterscotch",
+          "harga": 10000
+        }
       ],
-      "varianAktif": false,
-      "varianTipe": "warna",
-      "varian": [],
-      "cashbackJenis": "rupiah",
-      "cashbackNilai": 2700
+      "cashbackJenis": "",
+      "cashbackNilai": 0
     },
     {
       "id": 3,
